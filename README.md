@@ -4,7 +4,7 @@ I'm currently studying Computer Science at the Uni of Bath.<br>
 
 ## Find me at:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/beccahumphries) 
-[![Discord](https://img.shields.io/badge/Discord-%A970FF.svg?logo=discord&logoColor=white)](https://discord.com/users/becca_114)
+[![Discord](https://img.shields.io/badge/Discord-purple?style=for-the-badge&logo=discord&logoColor=white&color=A970FF)](https://discord.com/users/becca_114)
 
 # Tech Stack so far:
 <div align="center">
