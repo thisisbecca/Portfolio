@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./purple-banner.png" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Welcome+to+my+corner+of+GitHub!;Probaly+debugging...;Building+and+breaking+things;Turning+caffeine+into+code" alt="Typing SVG" />
 </p>
 
