@@ -1,6 +1,9 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Welcome+to+my+corner+of+GitHub!;Probaly+debugging...;Building+and+breaking+things;Turning+caffeine+into+code+%E2%98%95" alt="Typing SVG" />
+</p>
+
 # Me Me Me:
 I'm currently studying Computer Science at the Uni of Bath.<br> 
-
 
 ## Find me at:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/beccahumphries)
